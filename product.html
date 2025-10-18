@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | MyBrand</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navbar (same as index.html) -->
+  <!-- NAVBAR -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="bi bi-code-slash me-1"></i>MyBrand
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  <!-- Hero Section -->
+  <section class="py-5 text-center text-white" style="background:linear-gradient(135deg,#001f3f,#003366,#001f3f);">
+    <div class="container py-5">
+      <h1 class="fw-bold mb-3">Our Premium Products</h1>
+      <p class="lead">Explore a range of modern, high-quality digital products that power businesses worldwide.</p>
+    </div>
+  </section>
+
+  <!-- Product Categories -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5">Product Categories</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-laptop fs-1 text-primary mb-3"></i>
+              <h5>Web Applications</h5>
+              <p>Dynamic, scalable and secure web platforms built for modern businesses.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-phone fs-1 text-success mb-3"></i>
+              <h5>Mobile Apps</h5>
+              <p>Engaging Android & iOS apps with stunning UI and fast performance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-cart4 fs-1 text-danger mb-3"></i>
+              <h5>E-Commerce Platforms</h5>
+              <p>Customizable and user-friendly online stores to maximize sales growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Cards -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Featured Products</h2>
+        <p class="text-muted">Click “View Details” to see more about each product.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top" alt="CRM App">
+            <div class="card-body">
+              <h5 class="card-title">CRM Pro Cloud</h5>
+              <p class="text-muted">$99 / month</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal1">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top" alt="Analytics">
+            <div class="card-body">
+              <h5 class="card-title">DataVision Analytics</h5>
+              <p class="text-muted">$79 / month</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal2">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="card-img-top" alt="Software">
+            <div class="card-body">
+              <h5 class="card-title">Smart Office Suite</h5>
+              <p class="text-muted">$59 / license</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal3">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="POC system image.jpeg" class="card-img-top" alt="POS System">
+            <div class="card-body">
+              <h5 class="card-title">POS Retail System</h5>
+              <p class="text-muted">$120 / device</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal4">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9" class="card-img-top" alt="Ecommerce Platform">
+            <div class="card-body">
+              <h5 class="card-title">E-Shop Builder</h5>
+              <p class="text-muted">$199 / setup</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal5">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" class="card-img-top" alt="Mobile App">
+            <div class="card-body">
+              <h5 class="card-title">MyBrand Mobile App</h5>
+              <p class="text-muted">$49 / license</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal6">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="text-center py-5 text-white" style="background:#003366;">
+    <div class="container">
+      <h2 class="fw-bold">Want a Custom Product?</h2>
+      <p class="lead mb-4">Our team can build your dream product with top-tier quality and reliability.</p>
+      <a href="contact.html" class="btn btn-warning fw-semibold px-4">Contact Us Now</a>
+    </div>
+  </section>
+
+  <!-- Product Modals -->
+  <div class="modal fade" id="productModal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5>CRM Pro Cloud</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Manage leads, track sales, and enhance client relationships using our CRM Pro Cloud system.</p>
+          <ul>
+            <li>Multi-user management</li>
+            <li>Live chat integration</li>
+            <li>Custom reports and analytics</li>
+            <li>Data export & backup</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="productModal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5>DataVision Analytics</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Analyze trends, track KPIs and monitor business performance in real time.</p>
+          <ul>
+            <li>AI-based prediction models</li>
+            <li>Visual dashboard</li>
+            <li>Customizable widgets</li>
+            <li>Real-time insights</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- Add after productModal2 -->
+
+<div class="modal fade" id="productModal3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5>Smart Office Suite</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>A productivity suite for teams that need efficient document management and collaboration.</p>
+        <ul>
+          <li>Cloud file sync</li>
+          <li>Integrated calendar & tasks</li>
+          <li>Cross-device compatibility</li>
+          <li>Team chat and version control</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="productModal4" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5>POS Retail System</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>POS system designed for retail stores, cafes, and small businesses for quick checkout and reports.</p>
+        <ul>
+          <li>Barcode & receipt printer support</li>
+          <li>Real-time stock tracking</li>
+          <li>Daily sales reports</li>
+          <li>Offline mode supported</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="productModal5" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5>E-Shop Builder</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Launch your online store with our easy-to-use e-commerce builder.</p>
+        <ul>
+          <li>Custom templates</li>
+          <li>Secure payment gateways</li>
+          <li>Inventory & shipping management</li>
+          <li>SEO optimized storefront</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="productModal6" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5>MyBrand Mobile App</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Mobile app solution for businesses to manage operations and connect with customers.</p>
+        <ul>
+          <li>Push notifications</li>
+          <li>Custom branding</li>
+          <li>Offline support</li>
+          <li>Analytics dashboard</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- (Add similar modals for productModal3–6 if needed) -->
+<!-- Footer -->
+
+<footer class="pt-5" 
+style="background: linear-gradient(180deg, #000000, #001730, #000000) !important; 
+color: #e0e0e0 !important;">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- Brand & About -->
+      <div class="col-md-4">
+        <h4 class="fw-bold text-white mb-3">
+          <i class="bi bi-code-slash text-warning me-2"></i>MyBrand
+        </h4>
+        <p class="small">
+          We build modern, scalable and beautiful digital products.  
+          From responsive websites to powerful apps, we turn your ideas into real digital success stories.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-github"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2">
+        <h6 class="fw-bold text-white mb-3">Quick Links</h6>
+        <ul class="list-unstyled small">
+          <li><a href="index.html" class="text-decoration-none text-light">Home</a></li>
+          <li><a href="product.html" class="text-decoration-none text-light">Products</a></li>
+          <li><a href="services.html" class="text-decoration-none text-light">Services</a></li>
+          <li><a href="about.html" class="text-decoration-none text-light">About Us</a></li>
+          <li><a href="team.html" class="text-decoration-none text-light">Team</a></li>
+          <li><a href="blog.html" class="text-decoration-none text-light">Blog</a></li>
+          <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+          <li><a href="feedback.html" class="text-decoration-none text-light">Feedback</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white mb-3">Contact Info</h6>
+        <ul class="list-unstyled small">
+          <li><i class="bi bi-geo-alt text-warning me-2"></i>Lahore, Pakistan</li>
+          <li><i class="bi bi-telephone text-warning me-2"></i>+92 300 1234567</li>
+          <li><i class="bi bi-envelope text-warning me-2"></i>info@mybrand.com</li>
+          <li><i class="bi bi-clock text-warning me-2"></i>Mon – Sat : 9 AM – 6 PM</li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white mb-3">Subscribe Newsletter</h6>
+        <p class="small">Stay updated with our latest services and offers.</p>
+        <form class="d-flex flex-column flex-sm-row gap-2" onsubmit="return validateNewsletter(event)">
+          <input type="email" id="newsletterEmail" class="form-control bg-dark text-light border-secondary" placeholder="Enter email" required>
+          <button class="btn btn-warning fw-semibold" type="submit">Subscribe</button>
+        </form>
+        <small id="newsletterMsg" class="text-success mt-2 d-block"></small>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4" />
+
+    <!-- Bottom Bar -->
+    <div class="text-center small text-light-50">
+      <p class="mb-0">© <span id="year"></span> <strong>MyBrand</strong>. All Rights Reserved.</p>
+      <p class="mb-0">Designed with ❤️ by MyBrand Web Team.</p>
+    </div>
+  </div>
+</footer>
+ <script>
+     function validateNewsletter(event) {
+            event.preventDefault();
+            const emailInput = document.getElementById("newsletterEmail");
+            const msg = document.getElementById("newsletterMsg");
+            const emailRegex = /^[\w.-]+@[\w.-]+\.\w{2,}$/;
+
+            if (emailRegex.test(emailInput.value)) {
+                msg.textContent = "✅ Thank you for subscribing!";
+                msg.classList.replace("text-danger", "text-success");
+                emailInput.value = "";
+            } else {
+                msg.textContent = "❌ Please enter a valid email address.";
+                msg.classList.replace("text-success", "text-danger");
+            }
+        }
+    </script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

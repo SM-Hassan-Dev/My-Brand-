@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyBrand | Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .is-invalid {
+            border-color: #dc3545 !important;
+            background-color: rgba(220, 53, 69, 0.1) !important;
+        }
+
+        .is-valid {
+            border-color: #198754 !important;
+            background-color: rgba(25, 135, 84, 0.1) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="index.html"><i
+                    class="bi bi-code-slash me-1"></i>MyBrand</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="vh-50 d-flex align-items-center justify-content-center text-center"
+        style="background:linear-gradient(135deg,#001f3f,#007bff);margin-top:56px;">
+        <div class="container">
+            <h1 class="display-5 fw-bold text-white">Contact <span class="text-warning">Us</span></h1>
+            <p class="lead text-light">Send us a message and we will get back to you promptly.</p>
+        </div>
+    </header>
+
+    <!-- Contact Form -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control bg-dark text-light border-primary" id="name" required
+                                placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control bg-dark text-light border-primary" id="email"
+                                required placeholder="example@mail.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control bg-dark text-light border-primary" id="phone" required
+                                placeholder="+92 300 1234567">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control bg-dark text-light border-primary" id="message" rows="5"
+                                required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-semibold">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Alert Modal -->
+    <div class="modal fade" id="alertModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-light border border-primary">
+                <div class="modal-header border-0" id="alertHeader">
+                    <h5 class="modal-title fw-bold">Alert</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="alertMessage">
+                    <!-- Dynamic message -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+<footer class="pt-5" 
+style="background: linear-gradient(180deg, #000000, #001730, #000000) !important; 
+color: #e0e0e0 !important;">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- Brand & About -->
+      <div class="col-md-4">
+        <h4 class="fw-bold text-white mb-3">
+          <i class="bi bi-code-slash text-warning me-2"></i>MyBrand
+        </h4>
+        <p class="small">
+          We build modern, scalable and beautiful digital products.  
+          From responsive websites to powerful apps, we turn your ideas into real digital success stories.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-github"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2">
+        <h6 class="fw-bold text-white mb-3">Quick Links</h6>
+        <ul class="list-unstyled small">
+          <li><a href="index.html" class="text-decoration-none text-light">Home</a></li>
+          <li><a href="product.html" class="text-decoration-none text-light">Products</a></li>
+          <li><a href="services.html" class="text-decoration-none text-light">Services</a></li>
+          <li><a href="about.html" class="text-decoration-none text-light">About Us</a></li>
+          <li><a href="team.html" class="text-decoration-none text-light">Team</a></li>
+          <li><a href="blog.html" class="text-decoration-none text-light">Blog</a></li>
+          <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+          <li><a href="feedback.html" class="text-decoration-none text-light">Feedback</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white mb-3">Contact Info</h6>
+        <ul class="list-unstyled small">
+          <li><i class="bi bi-geo-alt text-warning me-2"></i>Lahore, Pakistan</li>
+          <li><i class="bi bi-telephone text-warning me-2"></i>+92 300 1234567</li>
+          <li><i class="bi bi-envelope text-warning me-2"></i>info@mybrand.com</li>
+          <li><i class="bi bi-clock text-warning me-2"></i>Mon – Sat : 9 AM – 6 PM</li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white mb-3">Subscribe Newsletter</h6>
+        <p class="small">Stay updated with our latest services and offers.</p>
+        <form class="d-flex flex-column flex-sm-row gap-2" onsubmit="return validateNewsletter(event)">
+          <input type="email" id="newsletterEmail" class="form-control bg-dark text-light border-secondary" placeholder="Enter email" required>
+          <button class="btn btn-warning fw-semibold" type="submit">Subscribe</button>
+        </form>
+        <small id="newsletterMsg" class="text-success mt-2 d-block"></small>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4" />
+
+    <!-- Bottom Bar -->
+    <div class="text-center small text-light-50">
+      <p class="mb-0">© <span id="year"></span> <strong>MyBrand</strong>. All Rights Reserved.</p>
+      <p class="mb-0">Designed with ❤️ by MyBrand Web Team.</p>
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        const form = document.getElementById("contactForm");
+        const alertModalEl = document.getElementById('alertModal');
+        const alertModal = new bootstrap.Modal(alertModalEl);
+        const alertHeader = document.getElementById("alertHeader");
+        const alertMessage = document.getElementById("alertMessage");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name");
+            const email = document.getElementById("email");
+            const phone = document.getElementById("phone");
+            const message = document.getElementById("message");
+
+            const nameRegex = /^[A-Za-z\s]{3,50}$/;
+            const emailRegex = /^[\w.-]+@[\w.-]+\.\w{2,}$/;
+            const phoneRegex = /^(\+92)?[0-9]{10,12}$/;
+            const messageRegex = /^.{10,1000}$/;
+
+            let valid = true;
+            let invalidFields = [];
+
+            [[name, nameRegex], [email, emailRegex], [phone, phoneRegex], [message, messageRegex]].forEach(([input, regex]) => {
+                if (!regex.test(input.value.trim())) {
+                    input.classList.add("is-invalid");
+                    input.classList.remove("is-valid");
+                    valid = false;
+                    invalidFields.push(input.placeholder);
+                } else {
+                    input.classList.remove("is-invalid");
+                    input.classList.add("is-valid");
+                }
+            });
+
+            if (valid) {
+                alertHeader.classList.remove("bg-danger");
+                alertHeader.classList.add("bg-success", "text-light");
+                alertHeader.querySelector(".modal-title").textContent = "Success!";
+                alertMessage.innerHTML = "✅ Your message has been successfully sent. We will contact you soon!";
+                alertModal.show();
+                form.reset();
+                [name, email, phone, message].forEach(f => f.classList.remove("is-valid"));
+            } else {
+                alertHeader.classList.remove("bg-success");
+                alertHeader.classList.add("bg-danger", "text-light");
+                alertHeader.querySelector(".modal-title").textContent = "Error!";
+                alertMessage.innerHTML = `❌ Please correct the following fields:<br><ul>${invalidFields.map(f => "<li>" + f + "</li>").join("")}</ul>`;
+                alertModal.show();
+            }
+        });
+        
+        // Footer-JS //
+        function validateNewsletter(event) {
+            event.preventDefault();
+            const emailInput = document.getElementById("newsletterEmail");
+            const msg = document.getElementById("newsletterMsg");
+            const emailRegex = /^[\w.-]+@[\w.-]+\.\w{2,}$/;
+
+            if (emailRegex.test(emailInput.value)) {
+                msg.textContent = "✅ Thank you for subscribing!";
+                msg.classList.replace("text-danger", "text-success");
+                emailInput.value = "";
+            } else {
+                msg.textContent = "❌ Please enter a valid email address.";
+                msg.classList.replace("text-success", "text-danger");
+            }
+        }
+
+
+    </script>
+</body>
+
+</html>

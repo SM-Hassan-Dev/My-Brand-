@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBrand — Home</title>
+
+  <!-- Bootstrap CSS + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Fade-in animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, #001f3f, #007bff);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      transition: 0.3s ease;
+    }
+
+    footer {
+      width: 100%;
+    }
+
+    /* Back to Top Button */
+    #backToTop {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 99;
+      display: none;
+      background-color: #ffc107;
+      border: none;
+      border-radius: 50%;
+      padding: 10px 14px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    #backToTop:hover {
+      background-color: #ffcd39;
+    }
+
+    /* About My brand */
+    .about-list li {
+      position: relative;
+      font-size: 1rem;
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      border-left: 3px solid transparent;
+      transition: all 0.3s ease;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 6px;
+      color: #cfd8dc;
+    }
+
+    .about-list li i {
+      color: #00e5ff;
+      /* Neon blue icon */
+      margin-right: 8px;
+      text-shadow: 0 0 8px #00e5ff;
+    }
+
+    .about-list li:hover {
+      border-left: 3px solid #00e5ff;
+      background: rgba(0, 229, 255, 0.1);
+      transform: translateX(5px);
+      box-shadow: 0 0 12px rgba(0, 229, 255, 0.3);
+      color: #ffffff;
+    }
+  </style>
+</head>
+
+<body class="bg-dark text-light">
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-code-slash me-1"></i>MyBrand
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero-section">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3 fade-in">Build. Ship. Impress.</h1>
+      <p class="lead mb-4 fade-in">Crafting modern, fast, and elegant web experiences powered by Bootstrap & JavaScript.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap fade-in">
+        <a href="product.html" class="btn btn-warning btn-lg fw-semibold">See Products</a>
+        <a href="services.html" class="btn btn-outline-light btn-lg">Explore Services</a>
+        <a href="contact.html" class="btn btn-outline-light btn-lg">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURE HIGHLIGHTS -->
+  <section class="py-5 bg-light text-dark">
+    <div class="container text-center">
+      <h2 class="fw-bold text-primary mb-4">Why Choose Us?</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm rounded feature-card fade-in">
+            <i class="bi bi-lightning-charge-fill text-warning fs-1"></i>
+            <h5 class="mt-3 fw-bold">Lightning Fast</h5>
+            <p class="text-muted small">Optimized workflows and rapid delivery cycles for quick deployment.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm rounded feature-card fade-in">
+            <i class="bi bi-shield-check text-success fs-1"></i>
+            <h5 class="mt-3 fw-bold">Secure & Reliable</h5>
+            <p class="text-muted small">Clean, secure, and scalable code to ensure your business runs smoothly.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm rounded feature-card fade-in">
+            <i class="bi bi-people-fill text-primary fs-1"></i>
+            <h5 class="mt-3 fw-bold">Customer Support</h5>
+            <p class="text-muted small">Friendly and dedicated support for your projects and updates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="py-5 bg-dark text-light">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6 fade-in">
+          <h2 class="fw-bold text-warning">About MyBrand</h2>
+          <p class="lead text-muted">
+            We’re a creative team of designers and developers delivering modern, scalable digital products that make
+            brands stand out.
+          </p>
+          <ul class="list-unstyled about-list mt-3">
+            <li><i class="bi bi-code-slash"></i> High-performance frontend architecture</li>
+            <li><i class="bi bi-cpu"></i> Responsive & accessible design systems</li>
+            <li><i class="bi bi-terminal-fill"></i> End-to-end product development</li>
+          </ul>
+
+        </div>
+        <div class="col-lg-6 fade-in">
+          <img src="computer AI-2.webp" class="img-fluid rounded shadow-lg" alt="About MyBrand" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT PREVIEW -->
+  <section class="py-5 bg-light text-dark">
+    <div class="container text-center">
+      <h2 class="fw-bold text-primary mb-4 fade-in">Our Work</h2>
+      <p class="text-muted mb-5 fade-in">We deliver excellence through our products and services.</p>
+      <div class="row g-4">
+        <div class="col-md-4 fade-in">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="computer course-1.jpg" class="card-img-top" alt="Product Alpha">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Product Alpha</h5>
+              <p class="card-text text-muted small">A sleek dashboard kit built for analytics and insights.</p>
+              <a href="product.html" class="btn btn-primary btn-sm">View More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 fade-in">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="Computer DM-3.avif" class="card-img-top" alt="Product Beta">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Product Beta</h5>
+              <p class="card-text text-muted small">Marketing templates optimized for growth and performance.</p>
+              <a href="product.html" class="btn btn-primary btn-sm">View More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 fade-in">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="computer AI-2.webp" class="card-img-top" alt="Product Gamma">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Product Gamma</h5>
+              <p class="card-text text-muted small">Modular UI components ready for enterprise solutions.</p>
+              <a href="product.html" class="btn btn-primary btn-sm">View More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="services.html" class="btn btn-outline-primary mt-4 fade-in">See All Services</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-5 bg-dark text-light">
+    <div class="container text-center fade-in">
+      <h2 class="fw-bold text-warning mb-4">Client Reviews</h2>
+      <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <blockquote class="blockquote">
+              <p class="lead">“Exceptional quality and attention to detail. Highly recommend MyBrand!”</p>
+              <footer class="blockquote-footer text-light">Zara, Startup Founder</footer>
+            </blockquote>
+          </div>
+          <div class="carousel-item">
+            <blockquote class="blockquote">
+              <p class="lead">“Brilliant communication and smooth delivery from start to finish.”</p>
+              <footer class="blockquote-footer text-light">Rehan, Project Manager</footer>
+            </blockquote>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ORIGINAL FOOTER START ======= -->
+  <footer class="pt-5" style="background: linear-gradient(180deg, #000000, #001730, #000000) !important; 
+color: #e0e0e0 !important;">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h4 class="fw-bold text-white mb-3">
+            <i class="bi bi-code-slash text-warning me-2"></i>MyBrand
+          </h4>
+          <p class="small">
+            We build modern, scalable and beautiful digital products.
+            From responsive websites to powerful apps, we turn your ideas into real digital success stories.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-light fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <h6 class="fw-bold text-white mb-3">Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-decoration-none text-light">Home</a></li>
+            <li><a href="product.html" class="text-decoration-none text-light">Products</a></li>
+            <li><a href="services.html" class="text-decoration-none text-light">Services</a></li>
+            <li><a href="about.html" class="text-decoration-none text-light">About Us</a></li>
+            <li><a href="team.html" class="text-decoration-none text-light">Team</a></li>
+            <li><a href="blog.html" class="text-decoration-none text-light">Blog</a></li>
+            <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+            <li><a href="feedback.html" class="text-decoration-none text-light">Feedback</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold text-white mb-3">Contact Info</h6>
+          <ul class="list-unstyled small">
+            <li><i class="bi bi-geo-alt text-warning me-2"></i>Lahore, Pakistan</li>
+            <li><i class="bi bi-telephone text-warning me-2"></i>+92 300 1234567</li>
+            <li><i class="bi bi-envelope text-warning me-2"></i>info@mybrand.com</li>
+            <li><i class="bi bi-clock text-warning me-2"></i>Mon – Sat : 9 AM – 6 PM</li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold text-white mb-3">Subscribe Newsletter</h6>
+          <p class="small">Stay updated with our latest services and offers.</p>
+          <form class="d-flex flex-column flex-sm-row gap-2" onsubmit="return validateNewsletter(event)">
+            <input type="email" id="newsletterEmail" class="form-control bg-dark text-light border-secondary"
+              placeholder="Enter email" required>
+            <button class="btn btn-warning fw-semibold" type="submit">Subscribe</button>
+          </form>
+          <small id="newsletterMsg" class="text-success mt-2 d-block"></small>
+        </div>
+      </div>
+      <hr class="border-secondary my-4" />
+      <div class="text-center small text-light-50">
+        <p class="mb-0">© <span id="year"></span> <strong>MyBrand</strong>. All Rights Reserved.</p>
+        <p class="mb-0">Designed with ❤️ by MyBrand Web Team.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======= FOOTER END ======= -->
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" title="Go to top"><i class="bi bi-arrow-up text-dark fs-5"></i></button>
+
+  <!-- JS -->
+  <script>
+    // Newsletter Validation
+    function validateNewsletter(event) {
+      event.preventDefault();
+      const emailInput = document.getElementById("newsletterEmail");
+      const msg = document.getElementById("newsletterMsg");
+      const emailRegex =  /^[\w.-]+@[\w.-]+\.\w{2,}$/;
+      if (emailRegex.test(emailInput.value)) {
+        msg.textContent = "✅ Thank you for subscribing!";
+        msg.classList.replace("text-danger", "text-success");
+        emailInput.value = "";
+      } else {
+        msg.textContent = "❌ Please enter a valid email address.";
+        msg.classList.replace("text-success", "text-danger");
+      }
+    }
+
+    // Fade-in Animation on Scroll
+    const elements = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+      const trigger = window.innerHeight * 0.9;
+      elements.forEach(el => {
+        if (el.getBoundingClientRect().top < trigger) el.classList.add('show');
+      });
+    });
+
+    // Back to Top
+    const backToTop = document.getElementById("backToTop");
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 300) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    };
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
